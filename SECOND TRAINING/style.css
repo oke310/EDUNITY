@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+.keys {
+  background-color: navy;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+height: 50px;
+padding-left: 50px;
+padding-right: 50px;
+}
+ul {
+  list-style: none;
+}
+.nav{
+  display: flex;
+  gap: 30px;
+}
+.bot{
+  background-color:purple;
+  border-radius: 12px;
+  width: 100px;
+  height: 30px;
+  border: none;
+}

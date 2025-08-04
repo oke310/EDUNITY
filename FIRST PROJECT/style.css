@@ -1,0 +1,9 @@
+.labake {
+  color: blue;
+}
+.wedding {
+  color: brown; background-color: beige;
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
